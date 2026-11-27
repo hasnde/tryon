@@ -1,0 +1,9 @@
+node_modules
+dist
+public/models
+public/wasm
+test-output
+.vercel
+
+# local secrets (never commit)
+.env.local
